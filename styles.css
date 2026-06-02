@@ -364,6 +364,18 @@ video {
   margin: 0;
 }
 
+.figure-grid.two img {
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  padding: 18px;
+}
+
+.figure-grid.three img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  padding: 16px;
+}
+
 .scenario-section .feature-figure img {
   background: #eef3f2;
 }
